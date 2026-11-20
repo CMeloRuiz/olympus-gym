@@ -457,7 +457,7 @@ const settings = [
   { key: 'hero_cta_secondary', value: 'Conoce Olympus', label: 'Boton secundario', group: 'hero', position: 7 },
 
   // Metricas (valores de ejemplo)
-  { key: 'metric_1_value', value: '350', label: 'Metrica 1 - valor', group: 'metricas', type: 'number', position: 1 },
+  { key: 'metric_1_value', value: '350+', label: 'Metrica 1 - valor', group: 'metricas', position: 1 },
   { key: 'metric_1_label', value: 'Afiliados activos', label: 'Metrica 1 - texto', group: 'metricas', position: 2 },
   { key: 'metric_2_value', value: '8', label: 'Metrica 2 - valor', group: 'metricas', type: 'number', position: 3 },
   { key: 'metric_2_label', value: 'Anos de oficio', label: 'Metrica 2 - texto', group: 'metricas', position: 4 },
